@@ -1,0 +1,6 @@
+card serial: T-02
+i want to inspectgraves
+so that i can identify damaged graves
+
+acceptence criteria:
+The manager can record inspection results and update grave conditions.
