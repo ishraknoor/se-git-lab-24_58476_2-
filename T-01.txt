@@ -1,0 +1,9 @@
+Card Serial: T-01
+
+User Story:
+As a Graveyard Manager
+I want to View all graves with their IDs, sections and current status
+So that I can monitor the overall graveyard condition
+
+Acceptance Criteria:
+All graves are displayed with their correct IDs, sections and statuses.
